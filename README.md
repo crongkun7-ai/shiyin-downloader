@@ -28,3 +28,8 @@
 
 - 仅下载你有权保存的公开内容
 - 抖音登录建议用小号（即将支持）
+
+## 用户反馈
+
+- 解析失败 / 功能建议请到 [Issues](https://github.com/crongkun7-ai/shiyin-downloader/issues) 提
+- 反馈时请附上链接和截图
